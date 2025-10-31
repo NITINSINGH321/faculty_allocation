@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.pyc
+.venv
+venv/
+
+# Docker (optional, as they are small)
+.dockerignore

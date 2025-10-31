@@ -1,0 +1,29 @@
+2025-10-30 22:21:53,534 - ERROR - Allocation error: No CGPA column found in input file.
+Traceback (most recent call last):
+  File "C:\Users\nitin\OneDrive\Desktop\Assign2\app.py", line 26, in allocate
+    raise ValueError("No CGPA column found in input file.")
+ValueError: No CGPA column found in input file.
+2025-10-30 22:21:53,534 - ERROR - Allocation error: No CGPA column found in input file.
+Traceback (most recent call last):
+  File "C:\Users\nitin\OneDrive\Desktop\Assign2\app.py", line 26, in allocate
+    raise ValueError("No CGPA column found in input file.")
+ValueError: No CGPA column found in input file.
+2025-10-30 22:21:53,534 - ERROR - Allocation error: No CGPA column found in input file.
+Traceback (most recent call last):
+  File "C:\Users\nitin\OneDrive\Desktop\Assign2\app.py", line 26, in allocate
+    raise ValueError("No CGPA column found in input file.")
+ValueError: No CGPA column found in input file.
+2025-10-30 22:21:53,534 - ERROR - Allocation error: No CGPA column found in input file.
+Traceback (most recent call last):
+  File "C:\Users\nitin\OneDrive\Desktop\Assign2\app.py", line 26, in allocate
+    raise ValueError("No CGPA column found in input file.")
+ValueError: No CGPA column found in input file.
+2025-10-30 22:21:53,534 - ERROR - Allocation error: No CGPA column found in input file.
+Traceback (most recent call last):
+  File "C:\Users\nitin\OneDrive\Desktop\Assign2\app.py", line 26, in allocate
+    raise ValueError("No CGPA column found in input file.")
+ValueError: No CGPA column found in input file.
+2025-10-30 23:13:54,162 - INFO - Output CSVs saved to disk.
+2025-10-30 23:14:35,163 - INFO - Output CSVs saved to disk.
+2025-10-30 23:20:55,533 - INFO - Output CSVs saved to disk.
+2025-10-30 23:27:55,221 - INFO - Output CSVs saved to disk.

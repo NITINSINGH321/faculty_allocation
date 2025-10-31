@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  app:
+    # Build the image from the Dockerfile in the current directory
+    build: .
+    container_name: btp-mtp-allocator
+    ports:
+      # Map port 8501 on the host to port 8501 in the container
+      - "8501:8501"
+    volumes:
+      # Mount the current directory into the /app directory in the container
+      # This allows for live code changes without rebuilding the image
+      - .:/app
